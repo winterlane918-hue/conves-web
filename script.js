@@ -1,0 +1,1 @@
+function openLetter(){env.style.display="none";letter.classList.remove("hide")}function finish(){document.body.innerHTML="<h1>Pesan ini telah dibaca. 💙</h1>"}
